@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>احمد اقبال (Ahmad Eghbal) | مدل و مهندس برق | وب‌سایت رسمی احمد اقبال</title>
+    <title>احمد اقبال (Ahmad Eghbal) | مدل و مهندس برق</title>
     
     <!-- سئوی پیشرفته و همگام با پنل دانش گوگل (Google Knowledge Graph: /g/11v754x6jj) -->
     <meta name="description" content="وب‌سایت رسمی احمد اقبال (Ahmad Eghbal)؛ مدل و مهندس برق (Model and Electrical Engineer)، متولد تبریز، قد ۱۸۵ سانتی‌متر، رتبه ۳ کنکور ریاضی ۱۳۹۵، کارشناسی ارشد مهندسی برق دانشگاه شهید بهشتی و بنیان‌گذار برند پوشاک و کالای لوکس AE (Æ).">
@@ -310,9 +310,8 @@
         .pillar-item p { font-size: 0.96rem; color: var(--text-muted); line-height: 1.9; }
         .social-knowledge-section { padding: 72px 0; border-bottom: 1px solid var(--border-line); }
         .social-knowledge-header { margin-bottom: 34px; }
-        .editorial-social-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(235px, 1fr)); gap: 16px; }
-        .editorial-social-card { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border: 1.5px solid var(--border-line); background: var(--bg-soft); text-decoration: none; color: var(--text-main); transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
-        .editorial-social-card:hover { border-color: var(--text-main); background: var(--bg-pure); transform: translateY(-4px); box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08); }
+       .editorial-social-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+        .editorial-social-card { display: flex; align-items: center; gap: 12px; padding: 15px 16px; border: 1.5px solid var(--border-line); background: var(--bg-soft); text-decoration: none; color: var(--text-main); transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1); min-width: 0; overflow: hidden; }
         .social-logo-badge { width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #ffffff; flex-shrink: 0; transition: transform 0.3s ease; }
         .editorial-social-card:hover .social-logo-badge { transform: scale(1.08); }
         .bg-ig { background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045); }
@@ -326,8 +325,9 @@
         .bg-sp { background: #1db954; }
         .bg-tb { background: #35465c; }
         .bg-wk { background: var(--google-blue); }
-        .social-card-info strong { display: block; font-size: 0.96rem; font-weight: 800; color: var(--text-main); line-height: 1.35; }
-        .social-card-info span { font-family: var(--font-en-sans); font-size: 0.72rem; font-weight: 600; color: var(--text-muted); letter-spacing: 0.04em; text-transform: none; direction: ltr; display: inline-block; }
+.social-card-info { min-width: 0; flex: 1; overflow: hidden; }
+        .social-card-info strong { display: block; font-size: 0.94rem; font-weight: 800; color: var(--text-main); line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .social-card-info span { font-family: var(--font-en-sans); font-size: 0.72rem; font-weight: 600; color: var(--text-muted); letter-spacing: 0.04em; text-transform: none; direction: ltr; text-align: right; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
         .crosslink-banner { margin: 72px 0; padding: 52px 48px; border: 2px solid var(--text-main); background: var(--bg-pure); display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap; transition: box-shadow 0.35s ease, transform 0.35s ease; }
         .crosslink-banner:hover { box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1); transform: translateY(-4px); }
         .crosslink-content h2 { font-size: 1.55rem; font-weight: 900; margin-bottom: 10px; }
@@ -339,7 +339,8 @@
         .footer-links { display: flex; flex-wrap: wrap; gap: 24px; }
         .footer-links a { color: var(--google-blue); text-decoration: none; font-weight: 700; }
         .footer-links a:hover { text-decoration: underline; }
-        @media (max-width: 960px) { .hero-spread, .editorial-story-grid, .feature-spread { grid-template-columns: 1fr; gap: 40px; padding: 44px 0; } .brand-showcase-box { position: static; padding: 28px 22px; } .nav-links { display: none; } .masthead-meta { flex-direction: column; gap: 6px; } .crosslink-banner { padding: 34px 24px; } }
+       @media (max-width: 960px) { .hero-spread, .editorial-story-grid, .feature-spread { grid-template-columns: 1fr; gap: 40px; padding: 44px 0; } .brand-showcase-box { position: static; padding: 28px 22px; } .nav-links { display: none; } .masthead-meta { flex-direction: column; gap: 6px; } .crosslink-banner { padding: 34px 24px; } .editorial-social-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .editorial-social-grid { grid-template-columns: 1fr; gap: 12px; } }
     </style>
 </head>
 <body>
@@ -370,7 +371,7 @@
         </div>
         <h1 class="masthead-title">AHMAD EGHBAL</h1>
         <p class="masthead-subtitle">
-            <a href="https://www.google.com/search?q=Ahmad+Eghbal&kgmid=/g/11v754x6jj" target="_blank" rel="noopener" class="kg-blue"><strong>احمد اقبال</strong></a> 
+            <span class="kg-blue"><strong>احمد اقبال</strong></span> 
             (<strong>Ahmad Eghbal</strong>) — 
             <a href="#academic-style" class="kg-blue"><strong>مدل و مهندس برق</strong></a> 
             (<span class="en-sans" style="letter-spacing:0.04em; font-weight:700;">Model and Electrical Engineer</span>)، متولد <strong>تبریز</strong>، دارنده <strong>رتبه ۳ کنکور ریاضی</strong>، فارغ‌التحصیل کارشناسی ارشد مهندسی برق از 
@@ -387,7 +388,7 @@
                 <span class="editorial-tag">WELCOME — صفحه رسمی</span>
                 
                 <h2 class="hero-headline">
-                    <a href="https://www.google.com/search?q=Ahmad+Eghbal&kgmid=/g/11v754x6jj" target="_blank" rel="noopener" class="kg-blue"><strong>احمد اقبال</strong></a> ورود شما به این پیج را خوش آمد می‌گوید
+                    <span class="kg-blue"><strong>احمد اقبال</strong></span> ورود شما به این پیج را خوش آمد می‌گوید
                 </h2>
                 
                 <h3 class="hero-subheadline">
@@ -423,7 +424,7 @@
             <div>
                 <span class="editorial-tag" style="display:inline-block; margin-bottom:14px;">BIOGRAPHY — درباره من</span>
                 <h2 class="section-heading">
-                    بیوگرافی <a href="https://www.google.com/search?q=Ahmad+Eghbal&kgmid=/g/11v754x6jj" target="_blank" rel="noopener" class="kg-blue"><strong>احمد اقبال</strong></a>؛ از <a href="#biography" class="kg-blue"><strong>رتبه ۳ کنکور ریاضی و دانشگاه شهید بهشتی</strong></a> تا <a href="#academic-style" class="kg-blue"><strong>مدلینگ و برند Æ</strong></a>
+                    بیوگرافی <span class="kg-blue"><strong>احمد اقبال</strong></span>؛ از <a href="#biography" class="kg-blue"><strong>رتبه ۳ کنکور ریاضی و دانشگاه شهید بهشتی</strong></a> تا <a href="#academic-style" class="kg-blue"><strong>مدلینگ و برند Æ</strong></a>
                 </h2>
                 
                 <p class="story-paragraph">
@@ -501,7 +502,7 @@
         <!-- بخش شبکه‌های اجتماعی رسمی و پلتفرم‌های تاییدشده (متصل به Google Knowledge Panel) -->
         <section id="official-profiles" class="social-knowledge-section">
             <div class="social-knowledge-header">
-                <span class="editorial-tag" style="display:inline-block; margin-bottom:14px;">OFFICIAL PROFILES — ۱۰ پلتفرم رسمی</span>
+                <span class="editorial-tag" style="display:inline-block; margin-bottom:14px;">OFFICIAL PROFILES — پروفایل‌های رسمی</span>
                 <h2 class="section-heading" style="margin-bottom: 10px;">
                     پروفایل‌های رسمی <a href="https://ahmadeghbal.ir" class="kg-blue"><strong>احمد اقبال (Ahmad Eghbal)</strong></a> در شبکه‌های اجتماعی جهانی
                 </h2>
